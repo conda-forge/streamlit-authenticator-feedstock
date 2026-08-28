@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.2"
+  version: "0.4.3"
 
 package:
   name: streamlit-authenticator
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/mkhorasani/Streamlit-Authenticator/archive/v${{ version }}.tar.gz
-  sha256: ca156de88830bf53dc69f690f57b4ef75dd18c6f72b819c197672110570ff34f
+  sha256: d81053c8a90c0abc7f888bc57777e32c78f1c8efd122424120cb3445bd0ac6f8
 
 build:
   number: 0
